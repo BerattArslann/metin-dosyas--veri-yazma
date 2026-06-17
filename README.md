@@ -1,0 +1,1 @@
+# metin-dosyas--veri-yazma
